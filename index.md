@@ -1,5 +1,4 @@
 # Frank Roarty — A Basement Lab and a Question About Empty Space
-*(draft v3 for Frank's approval — nothing published)*
 
 ## The general story
 Empty space is not quite empty. Physics has known for decades that when
