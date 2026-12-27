@@ -8,18 +8,13 @@ and the plates feel a real, measured pull. That is the Casimir effect,
 named for Hendrik Casimir, who predicted it in 1948.
 
 When two parallel conductive plates approach each other they have both
-capacitance and Casimir suppression. Capacitance dominates above a
-spacing of about 100 nm:
-
-    C = ε₀·A / d
-
-and below about 100 nm the Casimir force starts to dominate:
-
-    F/A = π²·ħ·c / (240·d⁴)
-
-Both include surface area A, such that substitution of measured
-capacitance values can be used in Casimir derivations — measure the
-capacitance, and the area cancels out of the Casimir side.
+capacitance and Casimir suppression. At low bias the crossover between
+them sits near 100 nm — about 0.17 V across the gap. Capacitance
+(C = ε₀·A / d) dominates at wider spacings or higher voltage; below
+the crossover the Casimir force (F/A = π²·ħ·c / (240·d⁴)) starts to
+dominate. Both include surface area A, such that substitution of
+measured capacitance values can be used in Casimir derivations —
+measure the capacitance, and the area cancels out of the Casimir side.
 
 Perfect parallel plates are the static Casimir effect. But defects, or
 an intentionally chaotic tapestry of geometries, form the dynamic
@@ -72,6 +67,9 @@ happening, or something ordinary is being misread. I am building
 macro-scale versions in tantalum oxide to find out which, honestly:
 leakage tests first, failed tests recorded as data, and a plain
 fuse in the circuit as a witness that cannot be argued with.
+
+A short [animation](white-vs-ours-v4.mp4) shows White's device beside
+my X50/X100 cross-coupled pair.
 
 ## For Casimir insiders
 - [Pocket Budget / temporal annex](https://doi.org/10.5281/zenodo.24794437)
