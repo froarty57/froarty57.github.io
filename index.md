@@ -68,7 +68,7 @@ macro-scale versions in tantalum oxide to find out which, honestly:
 leakage tests first, failed tests recorded as data, and a plain
 fuse in the circuit as a witness that cannot be argued with.
 
-A short [animation](white-vs-ours-v4.mp4) shows White's device beside
+A short [animation](white-vs-ours-v6.mp4) shows White's device beside
 my X50/X100 cross-coupled pair.
 
 ## For Casimir insiders
@@ -77,7 +77,7 @@ my X50/X100 cross-coupled pair.
 - [Density-Mismatch Discount of Molecular Dissociation in a Casimir
   Nanotapestry](https://doi.org/10.5281/zenodo.25662126)
   (Zenodo, 2026-12-26)
-- [Animation: White's device vs. my X50/X100 cross-coupled pair](white-vs-ours-v4.mp4)
+- [Animation: White's device vs. my X50/X100 cross-coupled pair](white-vs-ours-v6.mp4)
   — hosted in this repository. Magenta: tunneled electrons.
   Yellow: tank return.
 
