@@ -78,8 +78,8 @@ my X50/X100 cross-coupled pair.
   Nanotapestry](https://doi.org/10.5281/zenodo.25662126)
   (Zenodo, 2026-12-26)
 - [Animation: White's device vs. my X50/X100 cross-coupled pair](white-vs-ours-v6.mp4)
-  — hosted in this repository. Magenta: tunneled electrons.
-  Yellow: tank return.
+  — hosted in this repository. Magenta: tunneled electrons (blink).
+  Yellow: standing wave.
 
 ## Bench status (updated as data comes)
 - X50/X100 split-cathode pair formed, graphite cathodes on, masks to clear
