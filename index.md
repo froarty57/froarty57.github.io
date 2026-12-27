@@ -78,8 +78,7 @@ my X50/X100 cross-coupled pair.
   Nanotapestry](https://doi.org/10.5281/zenodo.25662126)
   (Zenodo, 2026-12-26)
 - [Animation: White's device vs. my X50/X100 cross-coupled pair](white-vs-ours-v10.mp4)
-  — hosted in this repository. Magenta: tunneled electrons (grow, jump, shrink).
-  Yellow: standing wave.
+  — hosted in this repository. Magenta: tunneled electrons (grow, jump, shrink). Yellow: standing wave.
 
 ## Bench status (updated as data comes)
 - X50/X100 split-cathode pair formed, graphite cathodes on, masks to clear
@@ -90,7 +89,11 @@ my X50/X100 cross-coupled pair.
   commercial capacitors, which is part of what this bench is chasing
   down to a clean, attributable measurement.
 - Next: capacitance certification, same-field leakage comparison,
-  passive cross-connection fuse test (2.5 A)
+  passive cross-connection fuse test (2.5 A). This round stays honest
+  to a macro replication attempt: same static geometry, scaled up.
+- After that, a colloid-masked nanotapestry seeking the dynamic
+  mirror effect — that is our own detour into what we think is
+  going on, not a replication of White's device.
 
 ## Contact
 froarty57@gmail.com
